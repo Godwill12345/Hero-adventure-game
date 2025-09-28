@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dj0nk2p2psg3r"
+path="res://.godot/imported/Pixel 4.mp3-d26e90dae5c7a8de9e3eafc08048b881.mp3str"
+
+[deps]
+
+source_file="res://My Assets/Pixel Music Pack/mp3/Pixel 4.mp3"
+dest_files=["res://.godot/imported/Pixel 4.mp3-d26e90dae5c7a8de9e3eafc08048b881.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
